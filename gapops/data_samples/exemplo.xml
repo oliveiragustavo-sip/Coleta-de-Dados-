@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<respostas>
+  <row>
+    <Nome>Ana Silva</Nome>
+    <Setor>Operações</Setor>
+    <PERGUNTA_FEITA>Você foi avisada da nova política de descontos?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Não sabia que tinha mudado, fiquei sem acesso à documentação nova.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Bruno Costa</Nome>
+    <Setor>Atendimento</Setor>
+    <PERGUNTA_FEITA>Como você recebeu a comunicação do novo SLA?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Foi tipo telefone sem fio, soube por terceiros.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Carla Mendes</Nome>
+    <Setor>Operações</Setor>
+    <PERGUNTA_FEITA>O treinamento de onboarding cobriu o que você precisa?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Sim, foi completo e cobriu tudo que eu precisava saber.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Diego Rocha</Nome>
+    <Setor>TI</Setor>
+    <PERGUNTA_FEITA>Como foi a transição pro novo sistema?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>O sistema travou várias vezes na primeira semana, falha no login.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Elena Pacheco</Nome>
+    <Setor>Atendimento</Setor>
+    <PERGUNTA_FEITA>A info sobre o feriado chegou claramente?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Recebi pela metade, tive falta de contexto sobre quem cobriria os turnos.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Fábio Lima</Nome>
+    <Setor>Financeiro</Setor>
+    <PERGUNTA_FEITA>O processo de reembolso ficou claro?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Sim, está bem documentado.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Gabriela Souza</Nome>
+    <Setor>RH</Setor>
+    <PERGUNTA_FEITA>Você foi informada da mudança de benefícios?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Tive informações cruzadas, cada gestor falou uma coisa diferente.</RESPOSTA_LITERAL>
+  </row>
+  <row>
+    <Nome>Henrique Alves</Nome>
+    <Setor>TI</Setor>
+    <PERGUNTA_FEITA>O incidente de segurança foi comunicado?</PERGUNTA_FEITA>
+    <RESPOSTA_LITERAL>Aquilo poderia derrubar as contas se não fosse contido a tempo.</RESPOSTA_LITERAL>
+  </row>
+</respostas>
